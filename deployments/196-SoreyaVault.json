@@ -1,0 +1,13 @@
+{
+  "chainId": 196,
+  "contract": "SoreyaVault",
+  "address": "0xa8424c7ee397E36ba5f5ABd274b43275c5106198",
+  "token": "0xBE8BD43cF1258C0Eb0fFB162c68c2De209434d9f",
+  "creator": "0x001Ded8c50a864eB4ec9B8C45715505d42B37103",
+  "tx": "0xec7e0daff1f5f2254ed32e8f53355031148f1d2f210a5569a61444a110200fa7",
+  "block": "80057671",
+  "deployer": "0x37F896b69c75dB6Ec25Eb19269e10eeB56308cC9",
+  "gasUsed": "229174",
+  "feeOKB": "0.00034834448",
+  "codeHash": "0x861f2551f469acd315124eef26add41ebaf31c96aad4d9028b0478200b9c2aaf"
+}
